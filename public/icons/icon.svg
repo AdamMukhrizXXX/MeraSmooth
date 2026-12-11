@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#0c1218"/>
+  <circle cx="256" cy="256" r="150" fill="none" stroke="rgba(255,255,255,0.35)" stroke-width="18"/>
+  <circle cx="256" cy="256" r="104" fill="rgba(255,255,255,0.10)" stroke="rgba(255,255,255,0.55)" stroke-width="10"/>
+  <path d="M256 152 L343 304 L169 304 Z" fill="#ff6b4a" opacity="0.9"/>
+  <circle cx="256" cy="256" r="26" fill="#f2f6f9"/>
+  <text x="256" y="448" text-anchor="middle" font-family="system-ui, sans-serif" font-size="56" font-weight="700" fill="#f2f6f9">MeraSmooth</text>
+</svg>

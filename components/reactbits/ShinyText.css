@@ -1,0 +1,16 @@
+.shine-track {
+  position: relative;
+  display: inline-block;
+  background: linear-gradient(120deg, #f2f6f9 40%, #ffb49e 50%, #f2f6f9 60%);
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shine 4s linear infinite;
+}
+
+@keyframes shine {
+  to {
+    background-position: -200% 0;
+  }
+}

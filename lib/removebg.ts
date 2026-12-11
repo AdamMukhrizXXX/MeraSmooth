@@ -39,7 +39,9 @@ export async function loadRemoveBgModel(onProgress: (p: RemoveBgProgress) => voi
   if (!sessionPromise) {
     sessionPromise = (async () => {
       onProgress({ stage: "load", percent: 0 });
-      const mod = (await import(/* webpackIgnore: true */ CDN)) as unknown as TransformersModule;
+      const mod = (await import(
+        /* webpackIgnore: true */ /* turbopackIgnore: true */ CDN
+      )) as unknown as TransformersModule;
       mod.env.allowLocalModels = false;
       const model = await mod.AutoModel.from_pretrained(MODEL, {
         dtype: "q8",

@@ -153,7 +153,7 @@ export function CameraView({ onCapture, notify }: Props) {
           playsInline
           muted
           autoPlay
-          className="h-full w-full bg-black object-cover transition-transform duration-100"
+          className="h-full w-full bg-black object-cover"
           style={hwRef.current ? undefined : { transform: `scale(${cssZoom})` }}
         />
 

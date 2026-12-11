@@ -187,6 +187,9 @@ export function Editor({ initialBlob, fileNameBase, notify }: Props) {
     setBusy("Meningkatkan gambar...");
     try {
       pushUndo(blob);
+      if (adj.sharpen > 0 && img.naturalWidth * img.naturalHeight > 12_000_000) {
+        notify("Ketajaman dilangkau: gambar melebihi 12 megapiksel", "info");
+      }
       const out = await enhanceToBlob(img, adj);
       setBlob(out);
       setAdj({ brightness: 1, contrast: 1, saturation: 1, sharpen: 0 });
